@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 📝 Notes API
 
 ### A simple, efficient REST API for managing notes.
@@ -113,6 +113,4 @@ repository and open a pull request.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
-Made with ☕ and curiosity.
-:::
+
