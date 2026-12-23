@@ -6,7 +6,7 @@
 Build, organize, and manage notes with a backend powered by **Node.js,
 Express.js, and MongoDB**.
 
-`<br/>`{=html}
+
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
